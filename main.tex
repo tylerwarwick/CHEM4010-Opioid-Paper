@@ -1,0 +1,180 @@
+\documentclass[12pt, letterpaper]{article}
+
+% Packages
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+%\usepackage{parskip}
+%\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+%\usepackage{cite}          % CSE citation-sequence support
+\usepackage{times}         % Times New Roman font
+\usepackage{fancyhdr}
+\usepackage{titling}
+\usepackage{verbatim}
+
+% Citation Style?
+%\bibliographystyle{apa}
+
+%\usepackage{natbib}
+%\usepackage[numbers,sort&compress]{natbib}
+%\usepackage[numbers]{natbib}
+%\bibliographystyle{vancouver}
+
+\usepackage[backend=biber, style=numeric-comp, sorting=none]{biblatex}
+%\setlength{\bibhang}{2em}
+
+
+
+\DeclareSourcemap{
+  \maps[datatype=bibtex]{
+    \map{
+      \step[fieldsource=doi, final]
+      \step[fieldset=url, null]
+      \step[fieldset=urldate, null]
+    }
+  }
+}
+\DeclareFieldFormat[article]{title}{#1}
+\DeclareFieldFormat[misc]{title}{#1}
+\DefineBibliographyStrings{english}{urlseen = {accessed}}
+
+\begin{comment}
+%\setlength{\bibhang}{2em}
+%\setlength{\bibitemsep}{0pt}
+%\renewcommand{\bibsetup}{\setlength{\itemindent}{-2em}\setlength{\leftmargin}{2em}}
+\defbibenvironment{bibliography}
+  {\list{[\printfield{labelnumber}]}
+        {\setlength{\leftmargin}{2.5em}
+         \setlength{\itemindent}{-2.5em}}}
+  {\endlist}
+  {\item}
+\end{comment}
+
+\addbibresource{bibliography.bib}
+
+% Double spacing
+\doublespacing
+
+% ── Header / Footer setup ──────────────────────────────────────────────────
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\thepage}   % page number top-right
+\renewcommand{\headrulewidth}{0pt}
+
+% Title page uses 'plain' style — suppress page number there
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \renewcommand{\headrulewidth}{0pt}
+}
+
+% ── Document ───────────────────────────────────────────────────────────────
+\begin{document}
+
+% ── Title Page ────────────────────────────────────────────────────────────
+\begin{titlepage}
+    \centering
+    \vspace*{3cm}
+
+    \begin{comment}
+    {\large\bfseries The Opioid Crisis: Regulatory Failure, Policy Overcorrection,\\
+    and Canada's Public Health Response}
+    \end{comment}
+    
+    {\large\bfseries From Prescription to Crisis: Regulatory Failure, Policy \\ Overcorrection, and Canada's Opioid Epidemic}
+
+    %\vspace{2cm}
+
+    {\normalsize Tyler Warwick (1130124)}
+
+    %\vspace{0.5cm}
+
+    {\normalsize CHEM4010: Chemical Industry}
+    %\\ University of Guelph}
+
+    %\vspace{0.5cm}
+
+    {\normalsize Instructor: Dr. Robert Reed}
+
+   % \vspace{0.5cm}
+
+    {\normalsize \today}
+
+    \vfill
+\end{titlepage}
+
+% Begin page numbering at 2 (title page is 1 but unseen)
+\setcounter{page}{2}
+
+% ── Body ──────────────────────────────────────────────────────────────────
+
+\section*{Introduction}
+The opioid crisis has captured our collective attention primarily because it's affected so many people, either directly or via a friend or family member. 1 in 8 Canadians have a close friend or family member that has developed a dependence on opioids \cite{korzinski_2018_canada}. Secondly, the crisis has garnered such widespread attention because it’s one of the most transparent cases of greed in modern society. A great deal of investigative work has been performed to help us understand why the crisis began and how we can avoid a similar fate in the future. What has stood out most to those watching has been the deliberate prioritization of profit over the lives of thousands by the pharmaceutical industry; leaving many justly feeling disaffected. 
+
+\section*{Origins of the Opioid Crisis}
+\subsection*{The Catalyst}
+ How did the same medications used to help relieve pain become the progenitor of widespread suffering? It happened under the guise of scientific inquiry and evidence-based decision making, except we let those who stood to gain the most from those decisions be the decision makers themselves. \\
+
+Any type of medical intervention carries an inherent amount of harm and risk with it. Medical professionals do their best to try and maintain a balance between beneficence and nonmaleficence; exposing their patients to an amount of risk that is proportional to the severity of their malady. The addiction profile of opioids has been well understood since the 1950s \cite{rayport_1954_experience}. It was for that reason their use was restricted to conditions where pain is severe and not manageable via alternative modalities, like in the case of cancer or end of life care \cite{willacy_2023_opioid}. This balance was entirely thrown off when in 1995 Purdue Pharma began developing labels for oxycodone, an opioid it produced, for chronic pain conditions like low-back pain and fibromyalgia \cite{kolodny_2020_how}. This wasn’t a clinically defensible decision but the fiscal results spoke for themselves. By 2001, Purdue Pharma’s OxyContin revenue had skyrocketed from 25 million to 1.4 billion, an increase of over 5500\% \cite{schulte_2018_how}. Other pharmaceutical companies  (PCs) felt their hands were tied and followed suit. From their point of view, they simply couldn’t assume the “risk” of having their market share eaten up. 
+
+
+\subsection*{Failure to Act}
+The PCs had drastically increased the level of opioid prescriptions by downplaying the risks and aggressively marketing to physicians for their use in pain management. However, this rampant and unprecedented increase did not go unnoticed. By 2002 the problem had garnered enough attention within healthcare circles that the FDA felt compelled to host an advisory meeting regarding the issue. The meeting was called to determine whether or not the prescription of opioids should be limited to a narrow set of conditions. Unfortunately, the forethought demonstrated in calling the meeting was finite because 8 of the 10 outside experts brought in had financial ties to PCs \cite{kolodny_2020_how}. Unsurprisingly the proposal for limiting opioid prescription practices was ruled against. They had missed their chance to divert the crisis in 2002 and by 2013 enough opioids had been prescribed to provide every adult in America with a full pill bottle \cite{dowell_2016_cdc}. This moment in the opioid crisis timeline stands out in particular because it highlights that those in charge were aware of the issue but simply failed to act in an appropriate manner.
+
+\subsection*{Flawed Evidence}
+Widespread corruption has been exposed retroactively, but how were PCs able to justify their claims regarding the efficacy and safety of opioids at the time? They did so by redefining what counted as acceptable evidence. Generally the standard for proving a novel therapeutic agent is both effective and safe is two randomized controlled trials (RCTs) that clearly demonstrate as much \cite{downing_2014_clinical}. This proved troublesome for PCs who needed to find evidence that would allow them to continue their mass opioid prescription programs. This is where the Enriched Enrollment Randomized Withdrawal Trial (EERW) comes in. In 2006, the FDA held another advisory meeting to develop a new study protocol for opioid efficacy. This meeting was hosted by an organization called Initiative on Methods, Measurement, and Pain Assessment in Clinical Trials (IMMPACT). Drug companies paid up to 35,000 dollars each to attend the meeting and exert their influence on FDA officials \cite{fauber_2013_fda}. The result was the development of EERWs, which remain the FDA’s standard of evidence to the present day \cite{kolodny_2020_how}. \\
+
+
+What exactly is so wrong with these EERWs? EERWs are structured so that all participants are initially given opioids for 4--6 weeks and develop a dependency. Only those who are able to tolerate the opioids are allowed to remain in the study. Participants are then separated into two groups; one group continues to be administered the opioid being tested, while the other receives a placebo \cite{campbell_2017_unsettling}. This study design is problematic for several reasons. With only tolerant participants remaining, the findings cannot be generalized to the public at large. Additionally, those who remain in the study and are placed in the placebo group begin to experience opioid withdrawal. This artificially inflates the positive effects of the opioid being tested, as the placebo groups experience excruciating withdrawal symptoms. This not only further invalidates the study’s findings, but also creates an incredibly inhumane ethical dilemma. The standard of care within RCTs requires that placebo groups receive a treatment of known efficacy and are never subjected to undue harm when an effective treatment exists \cite{worldmedicalassociation_2013_world}. These ethically dubious and scientifically flawed trials allowed PCs and regulators alike to convince themselves of opioid efficacy and continue their negligent prescription practices.
+
+
+\section*{The Overcorrection}
+The initial boom of opioid prescriptions beginning in the 1990s resulted in large numbers of people developing a dependency on opioids. All the more unfortunate was that those same people would have never been exposed to opioids in their lifetime if not by their doctor \cite{edlund_2014_the}. However, the severity of the opioid crisis can only be blamed partially on those prescription practices. The negative effects were greatly compounded by what medical institutions decided to do next. \\
+
+By the turn of the decade in 2010, the evidence of opioid misuse was too much to ignore. In 2014, regulators began by rescheduling hydrocodone from class III to class II, making it harder to prescribe \cite{usdrugenforcementagency_2014_dea}. The biggest shift came in 2016 when the CDC enacted strict limits on opioid prescriptions for chronic pain conditions \cite{americansocietyofhematology_2021_the}. These regulations created an “opiophobia” amongst physicians, who began limiting their prescriptions to protect themselves \cite{kolodny_2020_how}. Patients were tapered and then eventually cut off entirely. There was no scientific evidence to suggest this would be beneficial to those dealing with opioid dependency \cite{rubin_2019_hhs}. An entire population was made reliant on opioids, often meaning other methods of pain management no longer worked. Healthcare providers offered no roadmap for those cut off abruptly, leaving individuals to navigate withdrawal and their pre-existing pain alone. Many people had no choice but to turn to the illicit drug market to find relief. It was the rational and often only choice available for those who had put their trust in the healthcare system and been let down. The statistic that most clearly elucidates this causal link is also the most devastating; 80\% of Americans who used heroin had first misused opioids \cite{chisholmburns_2019_the}. These systemic failures seem clear when looking back, but at the time the blame was placed on the individuals who were told their plight was a moral failing. 
+
+\section*{The Arrival of Fentanyl}
+The migration of millions of people into the illicit drug market would have proved to be devastating on its own. This event was made infinitely more deadly when in 2014, fentanyl began sweeping its way through the illicit drug market. Fentanyl is a synthetic opioid and claims about its potency are wide-ranging. Conservative estimates identify its ED50 and LD50 as being one tenth that of morphine, with derivatives like carfentanil being up to 100 times as potent \cite{armenian_2018_fentanyl}. Its incredibly small effective dose means fentanyl is relatively cheap for illicit dealers to produce, incentivizing its incorporation into other illicit drugs like heroin \cite{healthcanada_2024_fentanyl}. \\
+
+Not only has fentanyl's small effective dose caused it to become pervasive within the illicit drug supply, but it also means minute deviations in dose can be fatal for users. In fact, almost all of the lethality of the opioid crisis occurred as a result of fentanyl and its derivatives. In 2012, fentanyl was responsible for 4\% of opioid-related deaths in British Columbia. This number skyrocketed to greater than 80\% in 2017. Analysis showed that opioid-related deaths due to opioids, other than fentanyl analogues, had remained stable \cite{belzak_2018_the}. The massive surge in deaths can be attributed almost entirely to fentanyl. These circumstances represented the worst case imaginable, as a huge influx of naive and desperate users entered the illicit drug market at the same time an extremely lethal compound flooded that same market. 
+
+
+\section*{Canada's Opioid Crisis}
+While the opioid crisis originated in the United States, the combination of shared pharmaceutical markets, parallel prescribing practices, and interconnected illicit drug networks allowed its underlying drivers to extend seamlessly into Canada, setting the stage for a similarly devastating public health emergency.
+%{\large TRANSITION TO CANADA REEEEE}
+
+\subsection*{Scale of the Canadian Opioid Crisis}
+While much attention has been given to the opioid crisis, it can be difficult to fully understand how devastating it has been for Canadians. By 2016, Canada had become the world's second largest consumer of opioid prescriptions despite having only the 38th largest population \cite{belzak_2018_the}. In that same year, 8 Canadians were dying due to opioid poisoning every single day. Opioids had become the fourth most abused substance in Canada, trailing behind only alcohol, tobacco and cannabis. That meant it was more common to abuse a prescription opioid than cocaine or heroin. The problem continued to worsen before reaching its peak in 2023. Approximately 8000 people would lose their lives to opioid poisonings that year alone, equal to a chilling loss of 22 Canadians per day \cite{publichealthagencyofcanada_2025_substancerelated}. This has tragically resulted in the loss of over 50,000 Canadians due to the opioid crisis since 2016.
+
+
+\subsection*{Canada's Public Health Response}
+The Canadian government understands how serious the opioid crisis is and is working to address the problem on the local, provincial and federal levels. This means systemic overhauls to make sure something like the opioid crisis cannot occur again, while also allocating resources to help those affected navigate the recovery process. In general, all of these practices have only been made possible because the philosophy on how best to treat addiction has caught up to the evidence. No longer do we place the responsibility on the individual to cure themselves. The final goal for those suffering from addiction remains abstinence, but setbacks on the road to recovery no longer constitute failure.
+
+\subsubsection*{Clinical Efforts}
+The first half of the solution lies in clinical settings. Healthcare providers now undergo extensive training on how to responsibly prescribe opioids and how to recognize opioid misuse disorder \cite{busse_2017_guideline}. The Canadian government has also made massive investment into mental health and addiction treatment. Over \$758 million was committed through the Substance Use and Addiction Program to fund more than 465 community-based projects since 2017 \cite{healthcanada_2025_federal}. Equally as important as preventing future opioid addictions is providing those who have developed addiction the tools for combating it. \\
+
+Additionally, much effort has been devoted to shift the philosophy that surrounds addictions treatment. Often the biggest hurdle for addiction treatment is getting those suffering to seek help in the first place \cite{ahad_2023_understanding}. Canada has invested in nationwide awareness campaigns that aim to break down social stigma surrounding mental health and addiction. The Know More Opioids campaign has reached over 200,000 students \cite{healthcanada_2025_federal}. Together, these efforts reflect a shift toward a more compassionate, evidence-based approach aimed at both preventing opioid misuse and supporting long-term recovery.
+
+
+\subsubsection*{Harm Reduction}
+The other half of the solution involves making it less dangerous for those using drugs to do so. It is not possible to assist someone along their recovery process if they pass away from drug poisoning. This ties into the larger theme of shifting the narrative around addiction. When someone is harmed or dies due to drug use, we no longer call it an "overdose" because that language seeks to place the blame on the victim. It frames the situation as though the user needs only to take the proper amount and that the injury sustained is their own fault. Instead we refer to these events as drug poisonings because people are using drugs that have been laced, unbeknownst to them, with a toxic substance like fentanyl \cite{britishcolumbiacentrefordiseasecontrol_2024_training}. \\
+
+Many organized initiatives have been put into place to make the illicit drug supply less dangerous for users. At a systemic level, Canada has appointed a fentanyl czar in Kevin Brosseau. His entire focus has been on working with all three levels of government and our American neighbours to stop the flow of fentanyl into Canada \cite{healthcanada_2025_federal}. Harm reduction services also help make drug use less dangerous at every step. Supervised consumption sites have been established where drugs can be tested for any contaminants prior to use. Supplies like clean syringes and first aid supplies are distributed to prevent the spread of accessory diseases like HIV/AIDS, Hepatitis C, and Hepatitis B \cite{healthcanada_2026_supervised}. Users are encouraged to use the drug in the presence of a qualified health professional, so in the case that a drug poisoning does occur, it can be treated effectively. Naloxone kits and training on how to use them have also become required by law in workplaces \cite{ministryoflabourimmigrationtrainingandskillsdevelopment_2024_naloxone}. All of these initiatives work together to make drug use less lethal. \\
+
+Services like opioid agonist therapy or safe consumption sites, for those whose pain can no longer be managed by opioid agonist therapy alone, allow users to work towards recovery without suffering through withdrawal. We don't expect someone with a broken leg to suffer in pain while their bone is repaired. We've finally begun to extend that same philosophy to those suffering from addiction. We can give them the tools and medications to deal with their pain and withdrawals, while at the same time working to break down the addiction patterns in their brain.
+
+\section*{Signs of Hope and the Road Ahead}
+Fortunately, these practices have helped Canada see its first decline in opioid-related deaths since 2016. In 2024 the number of deaths was 7289, a substantial decline from 7937 in 2023. However, a sobering reality remains, as in 2016 the opioid crisis was officially declared an emergency with 2832 deaths \cite{publichealthagencyofcanada_2025_substancerelated}. There has not been a year with fewer than 7000 deaths in Canada since 2020. The country's baseline for the last half-decade is 2 to 3 times as deadly as when the crisis was initially declared. Though steps taken by the Canadian government have given us signs of hope, there remains a substantial amount to be done. \\
+
+In closing, the opioid crisis illustrates how failure at multiple levels; corporate, regulatory and clinical, can compound into a large-scale public health disaster. The pursuit of profit was put above the health and well-being of the public, while flawed evidence and weak oversight allowed harmful practices to persist. It also demonstrates how decisions made in one country can extend beyond its borders, as compromised scientific standards and prescribing practices take root elsewhere. However, it would be far too easy to simply vilify the regulators and executives that failed to act. While doing so may feel justified, it does little to prevent similar crises in the future. Rather, this failure of regulation underlines how flawed incentive structures can undermine even those tasked with protecting the public. Instead of relying on individuals to act justly, we must design systems that actively eliminate bias and conflicts of interest. Ultimately, preventing the next crisis will depend not on better intentions, but on building institutions that make harmful outcomes far less possible to begin with.
+
+
+
+% ── References ─────────────────────────────────────────────────────────────
+\newpage
+%\section*{References}
+\small
+
+\printbibliography
+%\bibliography{bibliography}
+
+\end{document}
